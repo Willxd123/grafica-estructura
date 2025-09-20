@@ -1,0 +1,4 @@
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net9.0\MiProyectoOpenTK.GeneratedMSBuildEditorConfig.editorconfig
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net9.0\MiProyectoOpenTK.AssemblyInfoInputs.cache
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net9.0\MiProyectoOpenTK.AssemblyInfo.cs
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net9.0\MiProyectoOpenTK.csproj.CoreCompileInputs.cache

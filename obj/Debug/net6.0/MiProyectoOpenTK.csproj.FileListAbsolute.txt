@@ -1,0 +1,17 @@
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\MiProyectoOpenTK.exe
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\MiProyectoOpenTK.deps.json
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\MiProyectoOpenTK.runtimeconfig.json
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\MiProyectoOpenTK.dll
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\MiProyectoOpenTK.pdb
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\bin\Debug\net6.0\OpenTK.dll
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.csproj.AssemblyReference.cache
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.GeneratedMSBuildEditorConfig.editorconfig
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.AssemblyInfoInputs.cache
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.AssemblyInfo.cs
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.csproj.CoreCompileInputs.cache
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyec.909BABA9.Up2Date
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.dll
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\refint\MiProyectoOpenTK.dll
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.pdb
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\MiProyectoOpenTK.genruntimeconfig.cache
+E:\semestre 2-2025\grafica\tarae\MiProyectoOpenTK\obj\Debug\net6.0\ref\MiProyectoOpenTK.dll
